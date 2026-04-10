@@ -1,0 +1,26 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+server/dist/
+frontend/dist/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Project notes
+projectnote.md
+ccode.md
+ccodenote.md
+
+# OS
+.DS_Store
+
+# Claude Code local settings
+.claude/

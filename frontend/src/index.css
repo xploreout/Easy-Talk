@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1a3a5c;
+  --color-navy-light: #24527f;
+  --color-gold: #c9a84c;
+  --color-gold-light: #f0e6c8;
+  --color-warm-white: #f5f4f1;
+}
+
+/* Smooth font rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
